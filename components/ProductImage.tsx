@@ -55,7 +55,7 @@ export default function ProductImage({
   const theme = getFlavorTheme(flavor, category);
 
   return (
-    <div key={src} className="relative flex items-center justify-center overflow-hidden w-full h-full min-h-[220px]">
+    <div key={src} className="relative flex items-center justify-center overflow-hidden w-full h-full min-h-[180px]">
       {/* Dynamic Flavor Aura Glow */}
       {showAura && (
         <div
@@ -71,6 +71,7 @@ export default function ProductImage({
           src={currentSrc}
           alt={alt}
           fill
+          unoptimized
           priority={priority}
           sizes={sizes || '(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw'}
           onError={handleError}
@@ -83,6 +84,7 @@ export default function ProductImage({
           alt={alt}
           width={width}
           height={height}
+          unoptimized
           priority={priority}
           sizes={sizes || '(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw'}
           onError={handleError}
