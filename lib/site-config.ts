@@ -7,9 +7,9 @@ export const PRIMARY_DOMAIN = 'foger-vapes.store';
 export const OFFICIAL_DOMAINS = ['foger-vapes.store'] as const;
 
 export const DEFAULT_SITE_URL = 'https://foger-vapes.store';
-export const SUPPORT_EMAIL = 'support@foger-vapes.store';
-export const PAYMENTS_EMAIL = 'payments@foger-vapes.store';
-export const ORDERS_EMAIL = 'orders@foger-vapes.store';
+export const SUPPORT_EMAIL = 'sales@foger-vapes.store';
+export const PAYMENTS_EMAIL = 'sales@foger-vapes.store';
+export const ORDERS_EMAIL = 'sales@foger-vapes.store';
 
 /**
  * Returns active site URL based on environment or default
